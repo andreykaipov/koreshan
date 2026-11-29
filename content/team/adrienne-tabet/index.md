@@ -1,8 +1,8 @@
 ---
 type: member
-group: crew
 title: Adrienne Tabet
-role: SFX Sculptor
+group: crew
+role: SFX Sculptor / Makeup Artist
 photo: /img/team/adrienne-tabet.png
 weight: 3
 image_width: 28rem
