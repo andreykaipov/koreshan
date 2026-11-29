@@ -12,8 +12,16 @@ sponsors:
 sponsorLines:
   - Helen and Frank Stoykov Charitable Endowment Fund
   - Mary and Alex Mackenzie Community Impact Fund
-supportersHeading: ""
-supporters: []
+supportersHeading: Special Thanks
+supporters:
+  - name: Billy & Johanna
+  - name: " Joseph Archazki"
+  - name: Olivia Pi-Sunyer & Andrew Devore
+  - name: Anonymous (x2)
+  - name: Adina Friedlander
+  - name: "  Natali"
+  - name: " Ruth & Joel Mandelbaum"
+  - name: " Todd & Mindy Lefkowitz"
 ---
 Based on a true story, *Last Days of Koreshan* explores how utopian idealism can crumble when unfulfilled promises are made by false prophets. Although it occurred over a century ago, the tale of the Koreshans is one both overlooked and quite prescient towards today's climate.
 
