@@ -1,8 +1,8 @@
 ---
 type: member
-group: crew
 title: Nabedi Osorio
-role: Swing / Production Assistant
+group: crew
+role: " Key Production Assistant / Score Composer"
 photo: /img/team/nabedi.jpeg
 weight: 5
 instagram: https://www.instagram.com/nabedi
