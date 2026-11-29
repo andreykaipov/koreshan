@@ -2,9 +2,9 @@
 type: member
 title: Nabedi Osorio
 group: crew
-role: " Key Production Assistant / Score Composer"
+role: Score Composer /  Key Production Assistant
 photo: /img/team/nabedi.jpeg
-weight: 5
+weight: 4
 instagram: https://www.instagram.com/nabedi
 ---
 Producer
