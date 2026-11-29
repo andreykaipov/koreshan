@@ -1,7 +1,7 @@
 ---
 type: member
+title: Carla de Jesus Jerez
 group: cast
-title: Carla Jerez
 role: Actor, Anna
 photo: /img/team/carla-jerez_1500px.png
 weight: 5
