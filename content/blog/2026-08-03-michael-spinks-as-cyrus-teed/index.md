@@ -1,5 +1,5 @@
 ---
-title: Michael Spinks as Cyrus Teed
+title: "Cast Highlight: Michael Spinks"
 author: L. Fried
 category: news
 date: 2026-08-03T11:10:00.000-04:00
