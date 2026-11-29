@@ -1,10 +1,10 @@
 ---
 type: member
-group: crew
 title: Shamari Bryan
+group: crew
 role: Assistant Set Decorator
 photo: /img/team/shamari-bryant.webp
-weight: 7
+weight: 6
 website: https://www.erafilmz.com/
 instagram: https://www.instagram.com/erafilmz/
 ---
