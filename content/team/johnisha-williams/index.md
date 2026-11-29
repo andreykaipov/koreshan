@@ -1,8 +1,8 @@
 ---
 type: member
-group: crew
 title: Johnisha Williams
-role: Assistant Set Decorator
+group: crew
+role: Set Decorator
 photo: /img/team/img_6537.jpeg
 weight: 6
 instagram: https://www.instagram.com/johnisha.fm
