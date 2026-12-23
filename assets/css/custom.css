@@ -208,8 +208,8 @@ body h6,
 }
 
 .title-of {
-  font-family: "Krul-Regular";
-  font-weight: 2;
+  font-family: "krul", sans-serif;
+  font-weight: 400;
   font-size: 0.5em;
   display: block;
   line-height: 1;
